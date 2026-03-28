@@ -1,0 +1,17 @@
+bibata-cursor-theme
+brave-bin
+gnome-themes-extra-gtk2
+gnome-themes-extra-gtk2-debug
+gtk-engines
+gtk-engines-debug
+gtk2
+gtk2-debug
+mpvpaper
+mpvpaper-debug
+pixie-sddm-git
+python-pywal16
+veikk-tablet-bin
+veikk-tablet-bin-debug
+vscodium-bin
+yay-bin
+yay-bin-debug

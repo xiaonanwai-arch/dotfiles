@@ -1,0 +1,91 @@
+@import "/home/kai/.cache/wal/colors-waybar.css";
+
+* {
+    border: none;
+    font-family: "JetBrainsMono Nerd Font", "JetBrains Mono", monospace;
+    font-size: 14px;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== BAR ===== */
+window#waybar {
+    background: rgba(0, 0, 0, 0.2); /* soft transparent dark */
+    color: #e6e6e6;
+}
+
+/* ===== TOOLTIPS ===== */
+tooltip {
+    background: #2a2a3a;
+    border: 1px solid #44475a;
+    border-radius: 10px;
+}
+
+tooltip label {
+    color: #f8f8f2;
+}
+
+/* ===== GLOBAL MODULE STYLE ===== */
+#clock,
+#battery,
+#pulseaudio,
+#network {
+    padding: 0 14px;
+    margin: 0 4px;
+    background-color: #3b4252;   /* muted pastel dark */
+    color: #eceff4;              /* light readable text */
+    border-radius: 100px;
+    transition: all 0.2s ease;
+}
+
+/* ===== WORKSPACES ===== */
+#workspaces button {
+    padding: 0 12px;
+    margin: 0 3px;
+    background: #434c5e;
+    color: #d8dee9;
+    border-radius: 100px;
+    transition: all 0.2s ease;
+}
+
+#workspaces button.active {
+    background: #88c0d0;  /* pastel blue highlight */
+    color: #2e3440;       /* dark text for contrast */
+    padding: 0 18px;
+}
+
+#workspaces button:hover {
+    background: #81a1c1;
+}
+
+/* ===== HOVER ===== */
+#clock:hover,
+#battery:hover,
+#pulseaudio:hover,
+#network:hover {
+    background-color: #4c566a;
+}
+
+/* ===== BATTERY STATES ===== */
+#battery.warning {
+    background-color: #ebcb8b; /* pastel yellow */
+    color: #2e3440;
+}
+
+#battery.critical {
+    background-color: #bf616a; /* pastel red */
+    color: #ffffff;
+}
+
+/* ===== NETWORK ===== */
+#network.disconnected {
+    background-color: #d08770;
+    color: #2e3440;
+}
+
+/* ===== AUDIO ===== */
+#pulseaudio.muted {
+    background-color: #b48ead;
+    color: #2e3440;
+}
